@@ -1,0 +1,8 @@
+*.cdslck*
+*.log*
+CDS.log*
+panic.log
+simulation/
+.cadence/
+*~
+*.o
